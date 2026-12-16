@@ -1,4 +1,4 @@
-# SapphireCraft 1.4.1 — first public release
+# SapphireCraft 1.4.2 — transparency fix
 
 A clean-room, CPU-only cinematic effects suite for EffectCraft.
 
@@ -7,12 +7,29 @@ A clean-room, CPU-only cinematic effects suite for EffectCraft.
 - **~1,500** named presets
 - **65** transitions
 
+## What's fixed
+
+Effects applied to a text layer, a feathered matte or any source with an alpha
+channel no longer paint over the whole frame.
+
+- The `S_Texture*` family now stays inside the layer's alpha (the default
+  **Copy From Input** opacity behaviour).
+- `S_Gradient`, `S_GradientMulti`, `S_Grid`, `S_Caustics`, `S_Clouds`,
+  `S_HalfToneRings`, `S_Etching`, `S_Crosshatch`, `S_TextureTiles` and
+  `S_TextureWeave` now write premultiplied colour, so soft edges no longer halo
+  around text.
+
+Opaque layers render exactly as before.
+
 ## Install
 
-1. Download `SapphireCraft-1.4.1.zip` below.
+1. Download `SapphireCraft-1.4.2.zip` below.
 2. Unzip it.
 3. In EffectCraft: **Effect ▸ Install Effect Plug-in Bundle (Folder)…**
 4. Select the **`Prism Suite Bundle`** folder — the one that directly contains the `.wasm` files.
+
+If the host reports a module is already installed, delete the old
+`prism-*.wasm` files from the plug-ins folder first.
 
 Effects appear in the menu as `S_…`.
 
@@ -29,10 +46,10 @@ Effects appear in the menu as `S_…`.
 
 ## Verify
 
-SHA-256 of `SapphireCraft-1.4.1.zip`:
+SHA-256 of `SapphireCraft-1.4.2.zip`:
 
 ```
-7E4DD06CFD14834110A87ED0577F7783FB92DFB237FC378E32ACD51CB6267FF3
+9396449C65CB7967C88E15D8241AEFF07ED9D30D58F62979FEB066621C498FF0
 ```
 
 ## License

@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.4.2 — 16 December 2026
+
+Bug-fix release for layers with transparency: text layers, feathered mattes and
+sources with an alpha channel.
+
+**Fixed**
+
+- The `S_Texture*` family (TextureLoops, TextureCells, TexturePlasma, TextureFolded, TextureMicro, TextureMoire, TextureNeurons, TextureNoiseEmboss, TextureNoisePaint, TextureRidges, TextureSpots, TextureChromaSpiral) painted the whole frame when applied to a text layer or any layer with transparency. They now stay inside the layer's alpha, matching the default **Copy From Input** opacity behaviour.
+- Premultiplied output for `S_Gradient`, `S_GradientMulti`, `S_Grid`, `S_Caustics`, `S_Clouds`, `S_HalfToneRings`, `S_Etching`, `S_Crosshatch`, `S_TextureTiles` and `S_TextureWeave`: soft edges no longer carry full-brightness colour, removing halos around text and feathered mattes.
+
+**Package**
+
+- Install bundle: `SapphireCraft-1.4.2.zip` (`Prism Suite Bundle/`).
+
 ## 1.4.1 — 16 December 2026
 
 First public release.

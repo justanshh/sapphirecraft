@@ -56,7 +56,7 @@ See **[docs/effects.md](docs/effects.md)** for every effect and what it does.
 
 ## Install
 
-1. Download **`SapphireCraft-1.4.1.zip`** from [Releases](https://github.com/justanshh/sapphirecraft/releases/latest).
+1. Download **`SapphireCraft-1.4.2.zip`** from [Releases](https://github.com/justanshh/sapphirecraft/releases/latest).
 2. Unzip it.
 3. In EffectCraft, choose **Effect ▸ Install Effect Plug-in Bundle (Folder)…**
 4. Select the **`Prism Suite Bundle`** folder — the one that directly contains the `.wasm` files.
