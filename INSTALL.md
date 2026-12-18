@@ -8,7 +8,7 @@
 
 ## Install
 
-1. Download **`SapphireCraft-1.4.2.zip`** from [Releases](https://github.com/justanshh/sapphirecraft/releases/latest).
+1. Download **`SapphireCraft-1.4.3.zip`** from [Releases](https://github.com/justanshh/sapphirecraft/releases/latest).
 2. Unzip it. You get a **`Prism Suite Bundle`** folder containing 261 `prism-*.wasm` files.
 3. In EffectCraft, choose **Effect ▸ Install Effect Plug-in Bundle (Folder)…**
 4. Select the **`Prism Suite Bundle`** folder — the one that directly contains the `.wasm` files.

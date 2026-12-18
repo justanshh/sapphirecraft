@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.4.3 — 16 December 2026
+
+**Fixed**
+
+- Moving a control (colour, slider or point) while a named preset is selected now keeps your value. Before, the preset overwrote it on every render, so a colour edit under a named look appeared to do nothing. Switching presets still resets every preset-owned control, so a new look can never inherit the previous one.
+
+**Faster**
+
+- `S_TextureLoops` ring pattern now uses a lookup table: about 1.6× faster at preview sizes (36 → 22 ms at 640×360) and 296 → 227 ms at 1080p, with no visible change (maximum per-channel difference below 0.0001).
+
+**Note**
+
+- EffectCraft does not move the sliders when a preset is applied, so switching to **Custom** shows the sliders' values, not the preset's look. This is a host limitation; the preset is applied at render.
+
+**Package**
+
+- Install bundle: `SapphireCraft-1.4.3.zip` (`Prism Suite Bundle/`).
+
 ## 1.4.2 — 16 December 2026
 
 Bug-fix release for layers with transparency: text layers, feathered mattes and
